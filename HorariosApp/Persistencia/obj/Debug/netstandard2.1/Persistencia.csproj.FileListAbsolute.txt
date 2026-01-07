@@ -1,0 +1,73 @@
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosApp\persistencia\obj\Debug\netstandard2.1\Persistencia.csprojAssemblyReference.cache
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosApp\persistencia\obj\Debug\netstandard2.1\Persistencia.AssemblyInfoInputs.cache
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosApp\persistencia\obj\Debug\netstandard2.1\Persistencia.AssemblyInfo.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosApp\persistencia\obj\Debug\netstandard2.1\Persistencia.csproj.CoreCompileInputs.cache
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosApp\persistencia\bin\Debug\netstandard2.1\Persistencia.deps.json
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosApp\persistencia\bin\Debug\netstandard2.1\Persistencia.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosApp\persistencia\bin\Debug\netstandard2.1\Persistencia.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosApp\persistencia\bin\Debug\netstandard2.1\Dominio.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosApp\persistencia\bin\Debug\netstandard2.1\Dominio.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosApp\persistencia\obj\Debug\netstandard2.1\Persistencia.csproj.CopyComplete
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosApp\persistencia\obj\Debug\netstandard2.1\Persistencia.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosApp\persistencia\obj\Debug\netstandard2.1\Persistencia.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Persistencia.deps.json
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Persistencia.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Persistencia.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Dominio.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Dominio.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.csprojAssemblyReference.cache
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.AssemblyInfoInputs.cache
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.AssemblyInfo.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.csproj.CoreCompileInputs.cache
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.csproj.CopyComplete
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Persistencia.deps.json
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Persistencia.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Persistencia.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Dominio.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Dominio.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.csprojAssemblyReference.cache
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.AssemblyInfoInputs.cache
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.AssemblyInfo.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.csproj.CoreCompileInputs.cache
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.csproj.CopyComplete
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Persistencia.deps.json
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Persistencia.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Persistencia.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Dominio.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Dominio.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.csprojAssemblyReference.cache
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.AssemblyInfoInputs.cache
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.AssemblyInfo.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.csproj.CoreCompileInputs.cache
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.csproj.CopyComplete
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Persistencia.deps.json
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Persistencia.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Persistencia.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Dominio.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Dominio.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.AssemblyInfoInputs.cache
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.AssemblyInfo.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.csproj.CoreCompileInputs.cache
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.csproj.CopyComplete
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.csproj.AssemblyReference.cache
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.GeneratedMSBuildEditorConfig.editorconfig
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Persistencia.deps.json
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Persistencia.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Persistencia.pdb
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Dominio.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\bin\Debug\netstandard2.1\Dominio.pdb
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.csprojAssemblyReference.cache
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.AssemblyInfoInputs.cache
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.AssemblyInfo.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.csproj.CoreCompileInputs.cache
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.csproj.CopyComplete
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Persistencia\obj\Debug\netstandard2.1\Persistencia.pdb

@@ -1,0 +1,260 @@
+﻿@page
+@using HorariosApp.Dominio
+@model Presentacion.Pages.UnoModel
+@{
+}
+
+<h2 class="text-info">PROGRAMACION FICHAS CAI</h2>
+
+<div class="border" style="">
+    <form method="post">
+        <div class="container" style="padding: 30px;  ">
+            <!--Form para EL Ambiente-->
+            <div class="form-group">
+                <div class="row">
+                    <div class="col-sm-2">
+                        <label>Ficha Nº</label>
+                    </div>
+                    <div class="col-sm-4">
+                        <select id="Ambientes" onchange="ShowSelected();" class="form-control" asp-items="Model.NamesF">
+                            <option value="" disabled="" selected="">Seleccione la Ficha</option>
+                        </select>
+                        <input name="Ambiente" type="hidden" id="ficha">
+                        </select>
+                        <script type="text/javascript">
+                            function ShowSelected() {
+                                /* Para obtener el texto */
+                                var combo = document.getElementById("Ambientes");
+                                var selected = combo.options[combo.selectedIndex].text;
+                                document.getElementById("ficha").value = selected;
+                                
+                            }
+                        </script>
+                    </div>
+                    <div class="col-sm-2 ">
+                        <input type="submit" value="Consultar" class="btn btn-primary form-control">
+                    </div>
+                      <div class="col-sm-4 ">
+                        
+                        <input type="text" asp-for="Ficha.Numero" readonly class="form-control-plaintext font-italic text-center font-weight-bold text-danger" disabled>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+</div>
+
+
+
+<table class="table table-responsive table-bordered" >
+        <tr class="grilla">
+        <th class="grilla"></th>
+        <th class="grilla">LUNES</th>
+        <th class="grilla">MARTES</th>
+        <th class="grilla">MIERCOLES</th>
+        <th class="grilla">JUEVES</th>
+        <th class="grilla">VIERNES</th>
+        <th class="grilla">SABADO</th>
+    </tr>
+    @{
+                        var a=1;
+                        var b=1;
+                        var c=1;
+                        var d=1;
+                        var e=1;
+                        var f=1;
+                    }
+    @while ((a<16) && (b<16)&&(c<16)&&(d<16) && (e<16)&&(f<16))
+                   {
+     @for(int k = 1; k<17; k++)
+        {
+             
+                    Console.WriteLine("Valor de k:"+k);
+                    
+                    <tr> 
+                       <td>@(k+6):00</td> 
+                   
+                    @{Console.WriteLine("Valor de a:"+a);
+                    Console.WriteLine("Valor de b:"+b);
+                    Console.WriteLine("Valor de c:"+c);
+                    Console.WriteLine("Valor de d:"+d);}
+                    @if (Model.MFicha[a, 1].Ficha != " ")
+                    {
+                        Console.WriteLine("Valor de a:"+a);
+                        var time1=((Model.MFicha[a,1].HoraFinal-Model.MFicha[a,1].HoraInicio).Hours).ToString();
+                        Console.WriteLine("diferencia de horas en a:"+time1);  
+                        <td  rowspan="@time1">
+                        <div class="border container-fluid" style="background-color:#CCEFEA; font-weight:bold; font-size:xx-small;">
+                            
+                            @Model.MFicha[a,1].Apoyo
+                            <br>
+                            @Model.MFicha[a,1].Instructor.ToUpper()
+                            <br>
+                            @Model.MFicha[a,1].Ambiente
+                            <br>
+                            @Model.MFicha[a,1].Competencia
+                            <br>
+                            @Model.MFicha[a,1].Resultado
+                        </div>
+                        </td> 
+                       a=a+(Int32.Parse(time1));   
+                    }  else{
+                        <td></td>
+                        while (a<16)
+                        {
+                            a=a+1;
+                            
+                        }
+                    }
+         
+                   
+                    @if (Model.MFicha[b, 2].Ficha != " ")
+                    {
+                        Console.WriteLine("Valor de b:"+b);
+                        var time2=((Model.MFicha[b, 2].HoraFinal-Model.MFicha[b, 2].HoraInicio).Hours).ToString();
+                        Console.WriteLine("diferencia de horas en b:"+time2);  
+                        <td  rowspan="@time2">
+                        <div class="border container-fluid" style="background-color:#CCEFEA; font-weight:bold; font-size:xx-small;">
+                            
+                            @Model.MFicha[b, 2].Apoyo
+                            <br>
+                            @Model.MFicha[b, 2].Instructor.ToUpper()
+                            <br>
+                            @Model.MFicha[b, 2].Ambiente
+                            <br>
+                            @Model.MFicha[b, 2].Competencia
+                            <br>
+                            @Model.MFicha[b, 2].Resultado
+                        </div>
+                        </td> 
+                       b=b+(Int32.Parse(time2));   
+                    }  else{
+                        <td></td>
+                        while (b<16)
+                        {
+                            b=b+1;
+                            
+                        }
+                        }
+
+                        @if (Model.MFicha[c,3].Ficha != " ")
+                    {
+                        Console.WriteLine("Valor de c:"+c);
+                        var time3=((Model.MFicha[c,3].HoraFinal-Model.MFicha[c,3].HoraInicio).Hours).ToString();
+                        Console.WriteLine("diferencia de horas en c:"+time3);  
+                        <td  rowspan="@time3">
+                        <div class="border container-fluid" style="background-color:#CCEFEA; font-weight:bold; font-size:xx-small;">
+                            
+                            @Model.MFicha[c,3].Apoyo
+                            <br>
+                            @Model.MFicha[c,3].Instructor.ToUpper()
+                            <br>
+                            @Model.MFicha[c,3].Ambiente
+                            <br>
+                            @Model.MFicha[c,3].Competencia
+                            <br>
+                            @Model.MFicha[c,3].Resultado
+                        </div>
+                        </td> 
+                       c=c+(Int32.Parse(time3));   
+                    }  else{
+                        <td></td>
+                        while (c<16)
+                        {
+                            c=c+1;
+                            
+                        }
+                        }
+
+                        @if (Model.MFicha[d, 4].Ficha != " ")
+                    {
+                        Console.WriteLine("Valor de d:"+d);
+                        var time4=((Model.MFicha[d, 4].HoraFinal-Model.MFicha[d, 4].HoraInicio).Hours).ToString();
+                        Console.WriteLine("diferencia de horas en d:"+time4);  
+                        <td  rowspan="@time4">
+                        <div class="border container-fluid" style="background-color:#CCEFEA; font-weight:bold; font-size:xx-small;">
+                            
+                            @Model.MFicha[d, 4].Apoyo
+                            <br>
+                            @Model.MFicha[d, 4].Instructor.ToUpper()
+                            <br>
+                            @Model.MFicha[d, 4].Ambiente
+                            <br>
+                            @Model.MFicha[d, 4].Competencia
+                            <br>
+                            @Model.MFicha[d, 4].Resultado
+                        </div>
+                        </td> 
+                       d=d+(Int32.Parse(time4));   
+                    }  else{
+                        <td></td>
+                        while (d<16)
+                        {
+                            d=d+1;
+                            
+                        }
+                        }
+
+                        @if (Model.MFicha[e,5].Ficha != " ")
+                    {
+                        Console.WriteLine("Valor de e:"+e);
+                        var time5=((Model.MFicha[e,5].HoraFinal-Model.MFicha[e,5].HoraInicio).Hours).ToString();
+                        Console.WriteLine("diferencia de horas en a:"+time5);  
+                        <td  rowspan="@time5">
+                        <div class="border container-fluid" style="background-color:#CCEFEA; font-weight:bold; font-size:xx-small;">
+                            
+                            @Model.MFicha[e,5].Apoyo
+                            <br>
+                            @Model.MFicha[e,5].Instructor.ToUpper()
+                            <br>
+                            @Model.MFicha[e,5].Ambiente
+                            <br>
+                            @Model.MFicha[e,5].Competencia
+                            <br>
+                            @Model.MFicha[e,5].Resultado
+                        </div>
+                        </td> 
+                       e=e+(Int32.Parse(time5));   
+                    }  else{
+                        <td></td>
+                        while (e<16)
+                        {
+                            e=e+1;
+                            
+                        }
+                        }
+                     @if (Model.MFicha[f,6].Ficha != " ")
+                    {
+                        Console.WriteLine("Valor de f:"+f);
+                        var time6=((Model.MFicha[f,6].HoraFinal-Model.MFicha[f,6].HoraInicio).Hours).ToString();
+                        Console.WriteLine("diferencia de horas en a:"+time6);  
+                        <td  rowspan="@time6">
+                        <div class="border container-fluid" style="background-color:#CCEFEA; font-weight:bold; font-size:xx-small;">
+                            
+                            @Model.MFicha[f,6].Apoyo
+                            <br>
+                            @Model.MFicha[f,6].Instructor.ToUpper()
+                            <br>
+                            @Model.MFicha[f,6].Ambiente
+                            <br>
+                            @Model.MFicha[f,6].Competencia
+                            <br>
+                            @Model.MFicha[f,6].Resultado
+                        </div>
+                        </td> 
+                       f=f+(Int32.Parse(time6));   
+                    }  else{
+                        <td></td>
+                        while (f<16)
+                        {
+                            f=f+1;
+                            
+                        }
+                        }
+                        </tr> 
+        }    
+        } 
+            
+                        
+                
+</table>

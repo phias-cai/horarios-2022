@@ -1,0 +1,232 @@
+@page
+@using HorariosApp.Dominio
+@model Presentacion.Pages.FormClaseExtra1Model
+@{
+}
+<br>
+<h2 class="text-info">REGISTRAR CLASES</h2>
+<div class="border" style="">
+
+ 
+    <form method="post" asp-page-handler="uno">
+        <div class="container" style="padding: 30px;  ">
+            <!--Form para la ficha-->
+            <div class="form-group">
+                <div class="row">
+                    <div class="col-sm-2">
+                        <label>Ficha Nº</label>
+                    </div>
+                    <div class="col-sm-6">
+                        <input  type="hidden" name="numerof" asp-for="ficha.Numero"> 
+                        <input name="Ficha" type="text" id="ficha" asp-for="ficha.Numero" disabled>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+
+
+    <div class="border" style="">
+        
+
+            <div class="container" style="padding: 30px;  ">
+
+                <div class="form-group">
+                    <!--Form para nombre programa-->
+                    <input asp-for="ficha.Id" type="hidden">
+                    <div class="row">
+                        <div class="col-sm-2">
+                            <label>Programa</label>
+                        </div>
+                        <div class="col-sm-6">
+                            <input asp-for="programa.Nombre" type="hidden"> 
+                            <input class="form-control" type="text" asp-for="programa.Nombre" disabled>
+                        </div>
+                    </div>
+                </div>
+
+                
+
+                <div class="form-group">
+                    <!--Form para las competencias-->
+                    <div class="row">
+                        <div class="col-sm-2">
+                            <label>Competencia</label>
+                        </div>
+                        <div class="col-sm-6">
+                            <input asp-for="competencia.Nombre" name="Comp" type="hidden" > 
+                            <input class="form-control"asp-for="competencia.Nombre"  type="text" disabled>
+                              
+                        </div>  
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <!--Form para los Resultados-->
+                    <div class="row">
+                        <div class="col-sm-2">
+                            <label>Resultado</label>
+                        </div>
+                        <div class="col-sm-6">
+                            <select id="resultados" onchange="ShowSelected0(); " class="form-control"
+                                asp-items="Model.NamesR" required>
+                                <option value="" disabled="" selected="">Selecciona el Resultado</option>
+                            </select>
+                            <input name="Resultados" type="hidden" id="res">
+                            </select>
+                            <script type="text/javascript">
+                                function ShowSelected0() {
+                                    /* Para obtener el texto */
+                                    var combo = document.getElementById("resultados");
+                                    var selected = combo.options[combo.selectedIndex].text;
+                                    document.getElementById("res").value = selected;
+                                   
+                                }
+                            </script>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <!--Form para los instructores-->
+                    <div class="row">
+                        <div class="col-sm-2">
+                            <label>Instructor</label>
+                        </div>
+                        <div class="col-sm-6">
+                            <select id="instructores" onchange="ShowSelected1(); " class="form-control"
+                                asp-items="Model.NamesI" required>
+                                <option value="" disabled="" selected="">Selecciona el Instructor</option>
+                            </select>
+                            <input name="Instructor" type="hidden" id="Ins">
+                            </select>
+                            <script type="text/javascript">
+                                function ShowSelected1() {
+                                    /* Para obtener el texto */
+                                    var combo = document.getElementById("instructores");
+                                    var selected = combo.options[combo.selectedIndex].text;
+                                    document.getElementById("Ins").value = selected;
+                                    
+                                }
+                            </script>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <!--Form para el Apoyo-->
+                    <div class="row">
+                        <div class="col-sm-2">
+                            <label>Apoyo</label>
+                        </div>
+                        <div class="col-sm-6">
+                            <input type="text" placeholder="Ingrese el nombre del Apoyo" asp-for="clase.Apoyo" class="form-control"  required>     
+                        </div>
+                    </div>
+                </div>
+
+                 <div class="form-group">
+                    <!--Form para Las Observaciones-->
+                    <div class="row">
+                        <div class="col-sm-2">
+                            <label>Observaciones</label>
+                        </div>
+                        <div class="col-sm-6">
+                            <textarea class="form-control" id="exampleFormControlTextarea1" rows="3" asp-for="clase.Observaciones" placeholder="Ingrese las Observaciones" ></textarea>      
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <!--Form para los ambientes-->
+                    <div class="row">
+                        <div class="col-sm-2">
+                            <label>Ambiente</label>
+                        </div>
+                        <div class="col-sm-6">
+                            <select id="ambientes" onchange="ShowSelected3(); " class="form-control"
+                                asp-items="@Model.NamesA" required>
+                                <option value="" disabled="" selected="">Selecciona el Ambiente</option>
+                            </select>
+                            <input name="Ambiente" type="hidden" id="Amb">
+                            </select>
+                            <script type="text/javascript">
+                                function ShowSelected3() {
+                                    /* Para obtener el texto */
+                                    var combo = document.getElementById("ambientes");
+                                    var selected = combo.options[combo.selectedIndex].text;
+                                    document.getElementById("Amb").value = selected;
+                                    
+                                }
+                            </script>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <!--Form para el dia-->
+                    <div class="row">
+                        <div class="col-sm-2">
+                            <label>Día</label>
+                        </div>
+                        <div class="col-sm-6">
+                            <select asp-for="clase.Dia" class="form-control" asp-items="@Html.GetEnumSelectList<Dia>()" required>
+                                <option>Selecciona el Dia</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <!--Form para el Horas-->
+                    <div class="row">
+                        <div class="col-sm-2">
+                            <label>Hora Inicio</label>
+                        </div>
+                        <div class="col-sm-6">
+                            <input class="form-control" type="time" asp-for="clase.HoraInicio" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <!--Form para el Horas-->
+                    <div class="row">
+                        <div class="col-sm-2">
+                            <label>Hora Final</label>
+                        </div>
+                        <div class="col-sm-6">
+                            <input class="form-control" type="time" asp-for="clase.HoraFinal" required>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="form-group">
+                    <div class="row">
+                        <div class="col-sm-2 offset-sm-2">
+                            <button onclick="enviar1()" type="submit"
+                                class="btn btn-primary form-control">Guardar</button>
+                        </div>
+                        <div class="col-sm-2">
+                            <a asp-page="/Vistas/IndexAdmin" class="btn btn-success form-control">Volver</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+
+
+
+   @if (@ViewData["ErrorFichaHorario"] != null)
+    {
+        <script type="text/javascript">
+            window.onload = function () {
+                var message = '@ViewData["ErrorFichaHorario"]';
+                alert(message);
+            };
+        </script>
+    }

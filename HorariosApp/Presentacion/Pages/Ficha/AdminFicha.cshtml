@@ -1,0 +1,40 @@
+﻿@page
+@model Presentacion.Pages.AdminFichaModel
+@{
+}
+@using Microsoft.AspNetCore.Identity
+@using HorariosApp.Persistencia
+@using HorariosApp.Dominio
+@inject IRepositorio _repo
+<br>
+<h2 class="text-info">Administrar Ficha</h2>
+<br>
+<div class="border">
+<table class="table">
+    <tr class="grilla">
+        <th>Numero</th>
+        <th>Programa</th> 
+        <th>Edicion</th>
+        <th>Eliminación</th>
+    </tr>
+    
+        @foreach(var x in Model.ListaFicha){
+        <tr >
+            <td class="grilla">@x.Numero</td>
+           
+            @foreach (var item in @_repo.ConsultarProgramaxFicha1(x.Numero))
+            {
+                <td class="grilla">@item.ToUpper()</td>
+            }
+            
+            <td class="grilla">
+                <a type="button" asp-page="/Ficha/EditarFicha" class="btn btn-success" asp-route-ficha=@x.Numero>Editar</a>
+            </td>
+            <td class="grilla">
+                <a asp-page="/Ficha/AdminFicha" type="button" class="btn btn-danger" asp-route-fichaId=@x.Id>Eliminar</a>
+            </td>
+        </tr>
+        }
+    
+</table>
+</div>

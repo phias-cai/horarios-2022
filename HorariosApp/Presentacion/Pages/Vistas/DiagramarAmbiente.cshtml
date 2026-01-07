@@ -1,0 +1,88 @@
+﻿@page
+@model HorariosApp.Presentacion.DiagramarAmbienteModel
+@{
+}
+
+<h2 class="text-info">PROGRAMACION AMBIENTES CAI</h2>
+
+<div class="border" style="">
+    <form method="post">
+        <div class="container" style="padding: 30px;  ">
+            <!--Form para EL Ambiente-->
+            <div class="form-group">
+                <div class="row">
+                    <div class="col-sm-2">
+                        <label>Ambiente</label>
+                    </div>
+                    <div class="col-sm-4">
+                        <select id="Ambientes" onchange="ShowSelected();" class="form-control" asp-items="Model.NamesA">
+                            <option value="" disabled="" selected="">Seleccione el Ambiente</option>
+                        </select>
+                        <input name="Ambiente" type="hidden" id="ficha">
+                        </select>
+                        <script type="text/javascript">
+                            function ShowSelected() {
+                                /* Para obtener el texto */
+                                var combo = document.getElementById("Ambientes");
+                                var selected = combo.options[combo.selectedIndex].text;
+                                document.getElementById("ficha").value = selected;
+                               
+                            }
+                        </script>
+                    </div>
+                    <div class="col-sm-2 ">
+                        <input type="submit" value="Consultar" class="btn btn-primary form-control">
+                    </div>
+                      <div class="col-sm-4 ">
+                        
+                        <input type="text" asp-for="ambiente.Nombre" readonly class="form-control-plaintext font-italic text-center font-weight-bold text-danger" disabled>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+</div>
+
+<table class="tables" style="width: 100%;
+   border: 2px solid #000;">
+    <tr class="grilla">
+        <th class="grilla"></th>
+        <th class="grilla">LUNES</th>
+        <th class="grilla">MARTES</th>
+        <th class="grilla">MIERCOLES</th>
+        <th class="grilla">JUEVES</th>
+        <th class="grilla">VIERNES</th>
+        <th class="grilla">SABADO</th>
+    </tr>
+    @for (int i = 1; i < 17; i++)
+    {
+        <tr>
+            <td class="grilla">@(i+6):00</td>
+            @for (int j = 1; j < 7; j++)
+            {
+                <td class="grilla">
+                    @if (Model.MFicha[i, j].Ambiente != " ")
+                    {
+                        <div class="border container-fluid" style="background-color:#CCEFEA; font-weight:bold; font-size:xx-small;">
+                            
+                            @Model.MFicha[i,j].Apoyo
+                            <br>
+                            @Model.MFicha[i,j].Instructor.ToUpper()
+                            <br>
+                            @Model.MFicha[i,j].Ficha
+                            <br>
+                            @Model.MFicha[i,j].Competencia
+                            <br>
+                            @Model.MFicha[i,j].Resultado
+                        </div>
+                    }
+                </td>
+
+            }
+        </tr>
+    }
+
+
+
+
+</table>

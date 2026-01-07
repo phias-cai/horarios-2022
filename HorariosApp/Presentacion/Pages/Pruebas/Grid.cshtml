@@ -1,0 +1,51 @@
+﻿@page
+@model HorariosApp.Presentacion.GridModel
+@{
+}
+
+
+@foreach (var x in Model.ListofResultados)
+{
+    <p>@x.NombreR</p>
+}
+
+<h4>competencias</h4>
+<select id="Ppal" asp-for="competencia.Nombre" asp-items="Model.NamesC">
+  <option value="">Seleccione la competencia</option>
+</select>
+
+<h4>Resultados</h4>
+<select id="second" asp-for="resultados"></select>
+@section scripts{ 
+<script>
+    $(function () {
+        $("#Ppal").on("change", function() {
+            var competencia = $(this).val();
+            $("#second").empty();
+            $("#second").append("<option value=''>seleccione Resultado</option>");
+            $.getJSON(`?handler=Resultados&competencia=${competencia}`, (data) => {
+                $.each(data, function (i, item) {
+                    $("#second").append(`<option value="${item.second}">${item.NombreR}</option>`);
+                });
+            });
+        });
+    });
+</script>
+}
+
+<!--
+<script>
+    document.getElementById('Ppal').addEventListener('change', (e) => {
+        document.getElementById('second').innerHTML = "<option value=''>Seleccione Resultado</option>";
+        fetch(`?handler=Resultados&competencia.Nombre=${e.target.value}`)
+            .then((response) => {
+                return response.json();
+            })
+            .then((data) => {
+                Array.prototype.forEach.call(data, function (item, i) {
+                    document.getElementById('second').innerHTML += `<option value="${item.Resultados}">${item.NombreR}</option>`
+                });
+            });
+    });
+</script>
+-->

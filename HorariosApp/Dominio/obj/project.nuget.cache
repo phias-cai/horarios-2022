@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "I9Z+TXPVWVvzg2SFxdzty/wK3wy8OZm6FEFr8F+Vfs6OiN0jy4SK42BBDDYuvd2G/QvJFN2Vo4+NVPPyXVQSpg==",
+  "success": true,
+  "projectFilePath": "E:\\Horarios\\AppHorarios PHIAS- V2 - nuevo user\\AppHorarios PHIAS- V2 - nuevo user\\HorariosApp\\Dominio\\Dominio.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\SENA\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
+    "C:\\Users\\SENA\\.nuget\\packages\\netstandard.library\\2.0.3\\netstandard.library.2.0.3.nupkg.sha512",
+    "C:\\Users\\SENA\\.nuget\\packages\\system.componentmodel.annotations\\5.0.0\\system.componentmodel.annotations.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

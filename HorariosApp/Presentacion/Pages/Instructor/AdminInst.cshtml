@@ -1,0 +1,30 @@
+﻿@page
+@model Presentacion.Pages.AdminInstModel
+@{
+}
+<br>
+<h2 class="text-info">Administrar Instructores</h2>
+<br>
+<div class="border">
+<table class="table">
+    <tr class="grilla">
+        <th>Nombres</th>
+        <th>Edicion</th>
+        <th>Eliminación</th>
+    </tr>
+    
+        @foreach(var x in Model.ListaInstructores){
+        <tr >
+            <td class="grilla">@x.Nombres.ToUpper()</td>
+            
+            <td class="grilla">
+                <a type="button" asp-page="/Instructor/EditarInst" class="btn btn-success" asp-route-instructor=@x.Nombres>Editar</a>
+            </td>
+            <td class="grilla">
+                <a asp-page="/Instructor/AdminInst" type="button" class="btn btn-danger" asp-route-instructorId=@x.Id>Eliminar</a>
+            </td>
+        </tr>
+        }
+    
+</table>
+</div>

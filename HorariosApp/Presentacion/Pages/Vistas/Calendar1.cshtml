@@ -1,0 +1,59 @@
+﻿@page
+@model Presentacion.Pages.Calendar1Model
+@{
+}
+
+<h2>Calendar</h2>
+<div id="calendar"></div>
+
+<div>
+    <table>
+        
+            @foreach(var i in Model.events){
+                <tr>
+                <td id=tittle>@i.Title</td>
+                <td id=start>@i.Start</td>
+                <td id=end>@i.End</td>
+                </tr>
+            }
+        
+    </table>
+</div>
+
+    
+
+ 
+
+<link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.3/main.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.3/main.min.js"></script>
+
+
+
+<script>
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var calendarEl = document.getElementById('calendar');
+
+    var calendar = new FullCalendar.Calendar(calendarEl, {
+      initialView:'dayGridMonth',
+      headerToolbar: {
+        left: 'prev,next today',
+        center: 'title',
+        right: 'dayGridMonth,timeGridWeek,timeGridDay,listMonth'
+      },
+      
+      events: [
+      {
+        title:'Ejemplo',
+        start:'2022-09-08T08:00:00'
+      }],
+    });
+
+    calendar.render();
+  });
+
+</script>
+
+
+
+

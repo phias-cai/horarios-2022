@@ -1,0 +1,65 @@
+﻿@page
+@model Presentacion.Pages.EditarCompModel
+@{
+}
+<br>
+<h2 class="text-info">EDITAR COMPETENCIA</h2>
+<div class="border" style="">
+    <form method="post">
+
+        <div class="container" style="padding: 30px;  ">
+            <div class="form-group">
+                <div class="row">
+                    <div class="col-sm-4">
+                        <label >Programa:</label>
+                    </div>
+                    <div class="col-sm-4">
+                        <input asp-for="Nombre" readonly class="form-control-plaintext font-italic text-center font-weight-bold text-danger" disabled class="form-control">
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <div class="row">
+                    <div class="col-sm-4">
+                        <label>Numero Competencia</label>
+                    </div>
+                    <div class="col-sm-4">
+                        <input asp-for="competencia.Numero" class="form-control">
+                    </div>
+                    <span asp-validation-for="competencia.Numero" class="text-danger"></span>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <input type="hidden" asp-for="competencia.Id">
+                <div class="row">
+                    <div class="col-sm-4">
+                        <label>Nombre Competencia</label>
+                    </div>
+                    <div class="col-sm-4">
+                        <input asp-for="competencia.Nombre" class="form-control">
+                    </div>
+                    <span asp-validation-for="competencia.Nombre" class="text-danger"></span>
+                </div>
+            </div>
+
+
+
+            <div class="form-group">
+                <div class="row">
+                    <div class="col-sm-2 offset-sm-2">
+
+                        <input type="submit" value="Editar" class="btn btn-primary form-control">
+                    </div>
+                    <div class="col-sm-2">
+                        <a asp-page="/Vistas/IndexAdmin" class="btn btn-success form-control">Volver</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+
+
+
+</div>

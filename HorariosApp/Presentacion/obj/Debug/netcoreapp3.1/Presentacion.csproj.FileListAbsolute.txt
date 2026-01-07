@@ -1,0 +1,1286 @@
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\appsettings.Development.json
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\appsettings.json
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Properties\launchSettings.json
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Presentacion.exe
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Presentacion.deps.json
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Presentacion.runtimeconfig.json
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Presentacion.runtimeconfig.dev.json
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Presentacion.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Presentacion.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Presentacion.Views.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Presentacion.Views.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Presentacion.csprojAssemblyReference.cache
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Presentacion.AssemblyInfoInputs.cache
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Presentacion.AssemblyInfo.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Presentacion.csproj.CoreCompileInputs.cache
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Presentacion.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorAssemblyInfo.cache
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorAssemblyInfo.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Presentacion.TagHelpers.input.cache
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Presentacion.TagHelpers.output.cache
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorCoreGenerate.cache
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Error.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Index.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Privacy.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Shared\_Layout.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Shared\_ValidationScriptsPartial.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\_ViewImports.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\_ViewStart.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorTargetAssemblyInfo.cache
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorTargetAssemblyInfo.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Presentacion.Views.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Presentacion.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Presentacion.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Presentacion.genruntimeconfig.cache
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Presentacion.csproj.CopyComplete
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Logging.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Options.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Primitives.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Microsoft.Identity.Client.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Logging.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Newtonsoft.Json.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\System.Collections.Immutable.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\System.ComponentModel.Annotations.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\System.Configuration.ConfigurationManager.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\System.Runtime.Caching.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Dominio.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Persistencia.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Dominio.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\bin\Debug\netcoreapp3.1\Persistencia.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\Presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\Calendar1.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosapp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\Ejemplo.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosapp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ambiente\FormAmbiente.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosapp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Competencia\FormCompetencia.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosapp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ficha\FormFicha.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosapp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Instructor\FormInstructor.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosapp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Programa\FormPrograma.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosapp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\IndexAdmin.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.DotNet.PlatformAbstractions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Newtonsoft.Json.Bson.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\Uno.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Pruebas\Pruebas.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Pruebas\Grid.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarAmbiente.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarFicha.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarInstructor.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\FormResultado.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\Agregar.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases\FormClase.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases\FormClaseExtra.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Humanizer.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.UI.Views.V3.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.UI.Views.V4.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.UI.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.FileProviders.Embedded.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Identity.Core.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Contracts.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\dotnet-aspnet-codegenerator-design.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\NuGet.Frameworks.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.AttributedModel.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.Convention.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.Hosting.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.Runtime.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.TypedParts.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\Login.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\Logout.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\Register.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\_ViewImports.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\_ValidationScriptsPartial.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\_ViewImports.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\_ViewStart.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Shared\_LoginPartial.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\appsettings.Development.json
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\appsettings.json
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Properties\launchSettings.json
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.exe
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.deps.json
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.runtimeconfig.json
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.runtimeconfig.dev.json
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.Views.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.Views.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Humanizer.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.UI.Views.V3.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.UI.Views.V4.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.UI.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.DotNet.PlatformAbstractions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.FileProviders.Embedded.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Identity.Core.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Logging.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Options.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Primitives.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Identity.Client.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Logging.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Contracts.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\dotnet-aspnet-codegenerator-design.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Newtonsoft.Json.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Newtonsoft.Json.Bson.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\NuGet.Frameworks.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Collections.Immutable.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.ComponentModel.Annotations.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.AttributedModel.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.Convention.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.Hosting.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.Runtime.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.TypedParts.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Configuration.ConfigurationManager.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Runtime.Caching.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Dominio.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Persistencia.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Dominio.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Persistencia.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.csprojAssemblyReference.cache
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.AssemblyInfoInputs.cache
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.AssemblyInfo.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.csproj.CoreCompileInputs.cache
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorAssemblyInfo.cache
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorAssemblyInfo.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.TagHelpers.input.cache
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.TagHelpers.output.cache
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorCoreGenerate.cache
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\Login.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\Logout.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\Register.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\_ViewImports.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\_ValidationScriptsPartial.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\_ViewImports.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\_ViewStart.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ambiente\FormAmbiente.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases\FormClase.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases\FormClaseExtra.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Competencia\FormCompetencia.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Error.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ficha\FormFicha.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Index.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Instructor\FormInstructor.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Privacy.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Programa\FormPrograma.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Pruebas\Grid.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Pruebas\Pruebas.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\Agregar.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\FormResultado.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Shared\_Layout.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Shared\_LoginPartial.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Shared\_ValidationScriptsPartial.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\Calendar1.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarAmbiente.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarFicha.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarInstructor.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\Ejemplo.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\IndexAdmin.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\Uno.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\_ViewImports.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\_ViewStart.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorTargetAssemblyInfo.cache
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorTargetAssemblyInfo.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.Views.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.csproj.CopyComplete
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.genruntimeconfig.cache
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.csprojAssemblyReference.cache
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.AssemblyInfoInputs.cache
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.AssemblyInfo.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.csproj.CoreCompileInputs.cache
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorAssemblyInfo.cache
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorAssemblyInfo.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.TagHelpers.input.cache
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.TagHelpers.output.cache
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorCoreGenerate.cache
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\Login.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\Logout.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\Register.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\_ViewImports.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\_ValidationScriptsPartial.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\_ViewImports.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\_ViewStart.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ambiente\AdminAmb.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ambiente\Ambientes.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ambiente\EditarAmb.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ambiente\FormAmbiente.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases\Clases.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases\FormClase.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases\FormClaseExtra.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases\FormOtros.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Competencia\AdminComp.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Competencia\Competencias.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Competencia\EditarComp.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Competencia\FormCompetencia.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Error.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ficha\AdminFicha.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ficha\EditarFicha.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ficha\Fichas.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ficha\FormFicha.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Index.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Instructor\AdminInst.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Instructor\EditarInst.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Instructor\FormInstructor.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Instructor\Instructores.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Privacy.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Programa\AdminProg.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Programa\EditarProg.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Programa\FormPrograma.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Programa\Programas.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Pruebas\Grid.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Pruebas\Pruebas.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\AdminResul.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\AdminResul2.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\Agregar.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\EditarResul.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\FormResultado.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\Resultados.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Shared\_Layout.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Shared\_LoginPartial.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Shared\_ValidationScriptsPartial.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\Calendar1.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarAmbiente.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarFicha.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarInstructor.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarInstructor1.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarInstructor2.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarInstructorPrueba.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\Ejemplo.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\IndexAdmin.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\IndexUser.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\Uno.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\_ViewImports.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\_ViewStart.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorTargetAssemblyInfo.cache
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorTargetAssemblyInfo.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\appsettings.Development.json
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\appsettings.json
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Properties\launchSettings.json
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.exe
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.deps.json
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.runtimeconfig.json
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.runtimeconfig.dev.json
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.Views.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.Views.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Humanizer.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.UI.Views.V3.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.UI.Views.V4.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.UI.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.DotNet.PlatformAbstractions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.FileProviders.Embedded.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Identity.Core.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Logging.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Options.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Primitives.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Identity.Client.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Logging.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Contracts.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\dotnet-aspnet-codegenerator-design.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Newtonsoft.Json.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Newtonsoft.Json.Bson.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\NuGet.Frameworks.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Collections.Immutable.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.ComponentModel.Annotations.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.AttributedModel.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.Convention.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.Hosting.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.Runtime.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.TypedParts.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Configuration.ConfigurationManager.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Runtime.Caching.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Dominio.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Persistencia.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Dominio.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Persistencia.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.Views.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.csproj.CopyComplete
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.genruntimeconfig.cache
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases1\Clases1.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases1\FormClase1.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases1\FormClaseExtra1.cshtml.g.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases1\FormOtros1.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\appsettings.Development.json
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\appsettings.json
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Properties\launchSettings.json
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.exe
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.deps.json
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.runtimeconfig.json
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.runtimeconfig.dev.json
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.Views.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.Views.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Humanizer.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.UI.Views.V3.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.UI.Views.V4.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.UI.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.JsonPatch.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Razor.Language.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.CSharp.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.Razor.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.Workspaces.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.DotNet.PlatformAbstractions.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Design.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Relational.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Caching.Abstractions.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Caching.Memory.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.DependencyInjection.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.DependencyModel.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Identity.Core.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Identity.Stores.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Logging.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Logging.Abstractions.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Options.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Primitives.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Identity.Client.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Logging.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Protocols.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Tokens.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Contracts.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\dotnet-aspnet-codegenerator-design.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Newtonsoft.Json.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Newtonsoft.Json.Bson.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\NuGet.Frameworks.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Collections.Immutable.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.ComponentModel.Annotations.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.AttributedModel.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.Convention.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.Hosting.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.Runtime.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.TypedParts.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Configuration.ConfigurationManager.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Diagnostics.DiagnosticSource.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.IdentityModel.Tokens.Jwt.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Runtime.Caching.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Security.Cryptography.ProtectedData.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Dominio.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Persistencia.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Dominio.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Persistencia.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.csprojAssemblyReference.cache
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.AssemblyInfoInputs.cache
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.AssemblyInfo.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.csproj.CoreCompileInputs.cache
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.MvcApplicationPartsAssemblyInfo.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.MvcApplicationPartsAssemblyInfo.cache
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorAssemblyInfo.cache
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorAssemblyInfo.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.TagHelpers.input.cache
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.TagHelpers.output.cache
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorCoreGenerate.cache
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\Login.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\Logout.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\Register.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\_ViewImports.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\_ValidationScriptsPartial.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\_ViewImports.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\_ViewStart.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ambiente\AdminAmb.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ambiente\Ambientes.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ambiente\EditarAmb.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ambiente\FormAmbiente.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases1\Clases1.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases1\FormClase1.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases1\FormClaseExtra1.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases1\FormOtros1.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases\Clases.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases\FormClase.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases\FormClaseExtra.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases\FormOtros.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Competencia\AdminComp.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Competencia\Competencias.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Competencia\EditarComp.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Competencia\FormCompetencia.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Error.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ficha\AdminFicha.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ficha\EditarFicha.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ficha\Fichas.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ficha\FormFicha.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Index.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Instructor\AdminInst.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Instructor\EditarInst.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Instructor\FormInstructor.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Instructor\Instructores.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Privacy.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Programa\AdminProg.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Programa\EditarProg.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Programa\FormPrograma.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Programa\Programas.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Pruebas\Grid.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Pruebas\Pruebas.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\AdminResul.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\AdminResul2.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\Agregar.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\EditarResul.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\FormResultado.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\Resultados.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Shared\_Layout.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Shared\_LoginPartial.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Shared\_ValidationScriptsPartial.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\Calendar1.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarAmbiente.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarFicha.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarInstructor.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarInstructor1.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarInstructor2.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarInstructorPrueba.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\Ejemplo.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\IndexAdmin.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\IndexUser.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\Uno.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\_ViewImports.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\_ViewStart.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorTargetAssemblyInfo.cache
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorTargetAssemblyInfo.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.Views.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.csproj.CopyComplete
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.genruntimeconfig.cache
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\appsettings.Development.json
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\appsettings.json
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.exe
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.deps.json
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.runtimeconfig.json
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.runtimeconfig.dev.json
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.Views.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.Views.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Humanizer.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.UI.Views.V3.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.UI.Views.V4.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.UI.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.JsonPatch.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Razor.Language.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.CSharp.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.Razor.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.Workspaces.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.DotNet.PlatformAbstractions.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Design.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Relational.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Caching.Abstractions.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Caching.Memory.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.DependencyInjection.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.DependencyModel.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Identity.Core.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Identity.Stores.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Logging.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Logging.Abstractions.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Options.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Primitives.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Identity.Client.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Logging.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Protocols.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Tokens.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Contracts.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\dotnet-aspnet-codegenerator-design.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Newtonsoft.Json.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Newtonsoft.Json.Bson.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\NuGet.Frameworks.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Collections.Immutable.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.ComponentModel.Annotations.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.AttributedModel.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.Convention.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.Hosting.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.Runtime.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.TypedParts.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Configuration.ConfigurationManager.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Diagnostics.DiagnosticSource.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.IdentityModel.Tokens.Jwt.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Runtime.Caching.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Security.Cryptography.ProtectedData.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Dominio.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Persistencia.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Dominio.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Persistencia.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.AssemblyInfoInputs.cache
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.AssemblyInfo.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.csproj.CoreCompileInputs.cache
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.MvcApplicationPartsAssemblyInfo.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.MvcApplicationPartsAssemblyInfo.cache
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorAssemblyInfo.cache
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorAssemblyInfo.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.TagHelpers.input.cache
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.TagHelpers.output.cache
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorCoreGenerate.cache
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\Login.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\Logout.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\Register.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\_ViewImports.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\_ValidationScriptsPartial.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\_ViewImports.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\_ViewStart.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ambiente\AdminAmb.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ambiente\Ambientes.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ambiente\EditarAmb.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ambiente\FormAmbiente.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases1\Clases1.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases1\FormClase1.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases1\FormClaseExtra1.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases1\FormOtros1.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases\Clases.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases\FormClase.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases\FormClaseExtra.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases\FormOtros.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Competencia\AdminComp.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Competencia\Competencias.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Competencia\EditarComp.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Competencia\FormCompetencia.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Error.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ficha\AdminFicha.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ficha\EditarFicha.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ficha\Fichas.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ficha\FormFicha.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Index.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Instructor\AdminInst.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Instructor\EditarInst.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Instructor\FormInstructor.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Instructor\Instructores.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Privacy.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Programa\AdminProg.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Programa\EditarProg.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Programa\FormPrograma.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Programa\Programas.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Pruebas\Grid.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Pruebas\Pruebas.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\AdminResul.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\AdminResul2.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\Agregar.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\EditarResul.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\FormResultado.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\Resultados.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Shared\_Layout.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Shared\_LoginPartial.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Shared\_ValidationScriptsPartial.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\Calendar1.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarAmbiente.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarFicha.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarInstructor.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarInstructor1.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarInstructor2.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarInstructorPrueba.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\Ejemplo.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\IndexAdmin.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\IndexUser.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\Uno.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\_ViewImports.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\_ViewStart.cshtml.g.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorTargetAssemblyInfo.cache
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorTargetAssemblyInfo.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.Views.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.csproj.CopyComplete
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.genruntimeconfig.cache
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.csproj.AssemblyReference.cache
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.GeneratedMSBuildEditorConfig.editorconfig
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\appsettings.Development.json
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\appsettings.json
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Properties\launchSettings.json
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.exe
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.deps.json
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.runtimeconfig.json
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.runtimeconfig.dev.json
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.pdb
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.Views.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Presentacion.Views.pdb
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Humanizer.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Cryptography.Internal.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.UI.Views.V3.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.UI.Views.V4.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.UI.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.JsonPatch.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Razor.Language.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.CSharp.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.Razor.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.Workspaces.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.DotNet.PlatformAbstractions.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Design.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Caching.Abstractions.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Caching.Memory.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.DependencyInjection.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.DependencyModel.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.FileProviders.Abstractions.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.FileProviders.Embedded.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Identity.Core.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Identity.Stores.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Logging.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Options.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Primitives.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.Identity.Client.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Logging.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Protocols.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.IdentityModel.Tokens.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Contracts.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\dotnet-aspnet-codegenerator-design.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Newtonsoft.Json.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Newtonsoft.Json.Bson.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\NuGet.Frameworks.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Collections.Immutable.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.ComponentModel.Annotations.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.AttributedModel.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.Convention.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.Hosting.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.Runtime.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Composition.TypedParts.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Configuration.ConfigurationManager.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Diagnostics.DiagnosticSource.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.IdentityModel.Tokens.Jwt.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Runtime.Caching.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\System.Security.Cryptography.ProtectedData.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.pdb
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.pdb
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.pdb
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.pdb
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Dominio.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Persistencia.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Dominio.pdb
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\bin\Debug\netcoreapp3.1\Persistencia.pdb
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.csprojAssemblyReference.cache
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.AssemblyInfoInputs.cache
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.AssemblyInfo.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.csproj.CoreCompileInputs.cache
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.MvcApplicationPartsAssemblyInfo.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.MvcApplicationPartsAssemblyInfo.cache
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorAssemblyInfo.cache
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorAssemblyInfo.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.TagHelpers.input.cache
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.TagHelpers.output.cache
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorCoreGenerate.cache
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\Login.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\Logout.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\Register.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\Account\_ViewImports.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\_ValidationScriptsPartial.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\_ViewImports.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Areas\Identity\Pages\_ViewStart.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ambiente\AdminAmb.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ambiente\Ambientes.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ambiente\EditarAmb.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ambiente\FormAmbiente.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases1\Clases1.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases1\FormClase1.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases1\FormClaseExtra1.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases1\FormOtros1.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases\Clases.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases\FormClase.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases\FormClaseExtra.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Clases\FormOtros.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Competencia\AdminComp.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Competencia\Competencias.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Competencia\EditarComp.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Competencia\FormCompetencia.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Error.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ficha\AdminFicha.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ficha\EditarFicha.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ficha\Fichas.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Ficha\FormFicha.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Index.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Instructor\AdminInst.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Instructor\EditarInst.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Instructor\FormInstructor.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Instructor\Instructores.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Privacy.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Programa\AdminProg.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Programa\EditarProg.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Programa\FormPrograma.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Programa\Programas.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Pruebas\Grid.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Pruebas\Pruebas.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\AdminResul.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\AdminResul2.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\Agregar.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\EditarResul.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\FormResultado.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Resultados\Resultados.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Shared\_Layout.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Shared\_LoginPartial.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Shared\_ValidationScriptsPartial.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\Calendar1.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarAmbiente.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarFicha.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarInstructor.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarInstructor1.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarInstructor2.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\DiagramarInstructorPrueba.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\Ejemplo.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\IndexAdmin.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\IndexUser.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\Vistas\Uno.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\_ViewImports.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Razor\Pages\_ViewStart.cshtml.g.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorTargetAssemblyInfo.cache
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.RazorTargetAssemblyInfo.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.Views.pdb
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.csproj.CopyComplete
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.pdb
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\presentacion\obj\Debug\netcoreapp3.1\Presentacion.genruntimeconfig.cache

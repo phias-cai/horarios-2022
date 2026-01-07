@@ -1,0 +1,32 @@
+﻿@page
+@model Presentacion.Pages.AdminProgModel
+@{
+}
+<br>
+<h2 class="text-info">Administrar Programa</h2>
+<br>
+<div class="border">
+<table class="table">
+    <tr class="grilla">
+        <th>Nombre</th>
+        <th>Numero</th>
+        <th>Edicion</th>
+        <th>Eliminación</th>
+    </tr>
+    
+        @foreach(var x in Model.ListaPrograma){
+        <tr >
+            <td class="grilla">@x.Nombre.ToUpper()</td>
+            <td class="grilla">@x.Numero</td>
+            
+            <td class="grilla">
+                <a type="button" asp-page="/Programa/EditarProg" class="btn btn-success" asp-route-programa=@x.Nombre>Editar</a>
+            </td>
+            <td class="grilla">
+                <a asp-page="/Programa/AdminProg" type="button" class="btn btn-danger" asp-route-programaId=@x.Id>Eliminar</a>
+            </td>
+        </tr>
+        }
+    
+</table>
+</div>

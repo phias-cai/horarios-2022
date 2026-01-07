@@ -1,0 +1,109 @@
+@using Microsoft.AspNetCore.Identity
+@using HorariosApp.Persistencia
+@using HorariosApp.Dominio
+
+
+
+@inject SignInManager<IdentityUser> SignInManager
+@inject UserManager<IdentityUser> UserManager
+@inject IRepositorio _repo
+
+
+@if (SignInManager.IsSignedIn(User))
+{
+
+    Usuario temp =_repo.ConsultarUsuarioxCorreo(UserManager.GetUserName(User));
+    @if (temp.Nombres.Equals("Administrador" )){
+            <ul class="navbar-nav">
+         <li class="nav-item">
+            <a id="manage" class="nav-link text-dark" asp-area="Identity" asp-page="/Account/Manage/Index" title="Manage">Bienvenido  @temp.Nombres!</a>
+        </li>
+        <li class="nav-item">
+            <form id="logoutForm" class="form-inline" asp-area="Identity" asp-page="/Account/Logout" asp-route-returnUrl="@Url.Page("/Index", new { area = "" })">
+            <button id="logout" type="submit" class="nav-link btn btn-link text-dark">Logout</button>
+        </form>
+        </li>
+    </ul>
+        <ul class="navbar-nav flex-grow-1">
+            <li class="nav-item">
+                  <a class="nav-link text-dark" asp-area="" asp-page="/Vistas/IndexAdmin">HORARIOS-INDEX</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-dark" asp-area="" asp-page="/Vistas/DiagramarAmbiente">AMBIENTES</a>
+             </li>
+             <li class="nav-item">
+                 <a class="nav-link text-dark" asp-area="" asp-page="/Vistas/DiagramarInstructor">INSTRUCTOR</a>
+             </li>
+             <li class="nav-item">
+                <a class="nav-link text-dark" asp-area="" asp-page="/Vistas/DiagramarFicha">FICHAS</a>
+           </li>
+        </ul>
+
+    }else if(temp.Nombres.Equals("Editor" )){
+            <ul class="navbar-nav">
+         <li class="nav-item">
+            <a id="manage" class="nav-link text-dark" asp-area="Identity" asp-page="/Account/Manage/Index" title="Manage">Bienvenido  @temp.Nombres!</a>
+        </li>
+        <li class="nav-item">
+            <form id="logoutForm" class="form-inline" asp-area="Identity" asp-page="/Account/Logout" asp-route-returnUrl="@Url.Page("/Index", new { area = "" })">
+            <button id="logout" type="submit" class="nav-link btn btn-link text-dark">Logout</button>
+        </form>
+        </li>
+    </ul>
+        <ul class="navbar-nav flex-grow-1">
+            <li class="nav-item">
+                  <a class="nav-link text-dark" asp-area="" asp-page="/Vistas/IndexAdmin">HORARIOS-INDEX</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-dark" asp-area="" asp-page="/Vistas/DiagramarAmbiente">AMBIENTES</a>
+             </li>
+             <li class="nav-item">
+                 <a class="nav-link text-dark" asp-area="" asp-page="/Vistas/DiagramarInstructor">INSTRUCTOR</a>
+             </li>
+             <li class="nav-item">
+                <a class="nav-link text-dark" asp-area="" asp-page="/Vistas/DiagramarFicha">FICHAS</a>
+           </li>
+        </ul>
+
+
+    
+    }else if (temp.Nombres.Equals("Aprendiz"))
+    {
+         <ul class="navbar-nav">
+            <li class="nav-item">
+                <a id="manage" class="nav-link text-dark" asp-area="Identity" asp-page="/Account/Manage/Index" title="Manage">Bienvenido  @temp.Nombres!</a>
+            </li>
+       
+        <li class="nav-item">
+            <form id="logoutForm" class="form-inline" asp-area="Identity" asp-page="/Account/Logout" asp-route-returnUrl="@Url.Page("/Index", new { area = "" })">
+            <button id="logout" type="submit" class="nav-link btn btn-link text-dark">Logout</button>
+            </form>
+        </li>
+        </ul>
+        <ul class="navbar-nav flex-grow-1">
+           
+
+             <li class="nav-item">
+                <a class="nav-link text-dark" asp-area="" asp-page="/Vistas/DiagramarAmbiente">HORARIO AMBIENTES</a>
+             </li>
+             <li class="nav-item">
+                 <a class="nav-link text-dark" asp-area="" asp-page="/Vistas/DiagramarInstructor">HORARIO INSTRUCTOR</a>
+             </li>
+              <li class="nav-item">
+                <a class="nav-link text-dark" style="color: blue;" asp-area="" asp-page="/Vistas/DiagramarFicha"> HORARIO FICHAS</a>
+            </li>
+
+         </ul>
+        
+    }
+   
+}
+else
+{
+    <ul class="navbar-nav">
+    <li class="nav-item">
+        <a class="nav-link text-dark" id="login" asp-area="Identity" asp-page="/Account/Login">Login</a>
+    </li>
+    </ul>
+}
+

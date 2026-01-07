@@ -1,0 +1,55 @@
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosApp\dominio\bin\Debug\netstandard2.0\Dominio.deps.json
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosApp\dominio\bin\Debug\netstandard2.0\Dominio.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosApp\dominio\bin\Debug\netstandard2.0\Dominio.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosApp\dominio\obj\Debug\netstandard2.0\Dominio.csprojAssemblyReference.cache
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosApp\dominio\obj\Debug\netstandard2.0\Dominio.AssemblyInfoInputs.cache
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosApp\dominio\obj\Debug\netstandard2.0\Dominio.AssemblyInfo.cs
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosApp\dominio\obj\Debug\netstandard2.0\Dominio.csproj.CoreCompileInputs.cache
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosApp\dominio\obj\Debug\netstandard2.0\Dominio.dll
+C:\Users\Diana Marin\Desktop\AppHorarios\horariosApp\dominio\obj\Debug\netstandard2.0\Dominio.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\Dominio\bin\Debug\netstandard2.0\Dominio.deps.json
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\Dominio\bin\Debug\netstandard2.0\Dominio.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\Dominio\bin\Debug\netstandard2.0\Dominio.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.csprojAssemblyReference.cache
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.AssemblyInfoInputs.cache
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.AssemblyInfo.cs
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.csproj.CoreCompileInputs.cache
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.dll
+C:\Users\Diana Marin\Desktop\AppHorarios - version desplegada\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\Dominio\bin\Debug\netstandard2.0\Dominio.deps.json
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\Dominio\bin\Debug\netstandard2.0\Dominio.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\Dominio\bin\Debug\netstandard2.0\Dominio.pdb
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.csprojAssemblyReference.cache
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.AssemblyInfoInputs.cache
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.AssemblyInfo.cs
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.csproj.CoreCompileInputs.cache
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.dll
+C:\Users\Diana Marin\Desktop\AppHorarios PHIAS- V2\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\Dominio\bin\Debug\netstandard2.0\Dominio.deps.json
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\Dominio\bin\Debug\netstandard2.0\Dominio.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\Dominio\bin\Debug\netstandard2.0\Dominio.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.csprojAssemblyReference.cache
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.AssemblyInfoInputs.cache
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.AssemblyInfo.cs
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.csproj.CoreCompileInputs.cache
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.dll
+D:\HORARIOS\AppHorarios PHIAS- V2\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Dominio\bin\Debug\netstandard2.0\Dominio.deps.json
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Dominio\bin\Debug\netstandard2.0\Dominio.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Dominio\bin\Debug\netstandard2.0\Dominio.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.AssemblyInfoInputs.cache
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.AssemblyInfo.cs
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.csproj.CoreCompileInputs.cache
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.dll
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.pdb
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.csproj.AssemblyReference.cache
+D:\HORARIOS\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.GeneratedMSBuildEditorConfig.editorconfig
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Dominio\bin\Debug\netstandard2.0\Dominio.deps.json
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Dominio\bin\Debug\netstandard2.0\Dominio.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Dominio\bin\Debug\netstandard2.0\Dominio.pdb
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.csprojAssemblyReference.cache
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.AssemblyInfoInputs.cache
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.AssemblyInfo.cs
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.csproj.CoreCompileInputs.cache
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.dll
+E:\Horarios\AppHorarios PHIAS- V2 - nuevo user\AppHorarios PHIAS- V2 - nuevo user\HorariosApp\Dominio\obj\Debug\netstandard2.0\Dominio.pdb

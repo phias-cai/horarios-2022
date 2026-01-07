@@ -1,0 +1,43 @@
+﻿@page
+@model HorariosApp.Presentacion.PruebasModel
+@{
+}
+<style></style>
+
+<table class="tables" style="width: 100%;
+   border: 2px solid #000;">
+    <tr>
+        <th ></th>
+        <th >LUNES</th>
+        <th >MARTES</th>
+        <th>MIERCOLES</th>
+        <th>JUEVES</th>
+        <th>VIERNES</th>
+        <th>SABADO</th>
+    </tr>
+      @for (int i = 1; i < 17; i++)
+    {
+        <tr>
+            <td >@(i+6):00</td>
+            @for (int j = 1; j < 7; j++)
+            {
+                <td class="uno">
+                    @if(Model.MFicha[i,j].Ambiente!=" "){
+                    <div class="border container-fluid" style="background-color:#CCEFEA; font-weight:bold; font-size:xx-small;">
+                        @Model.MFicha[i,j].Competencia
+                        <br>
+                         @Model.MFicha[i,j].Ficha
+                          <br>
+                         @Model.MFicha[i,j].Instructor    
+                    </div>
+                    }
+                </td>
+
+            }
+        </tr>
+    }
+
+
+
+
+</table>

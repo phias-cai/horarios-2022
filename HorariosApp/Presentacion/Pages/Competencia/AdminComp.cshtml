@@ -1,0 +1,71 @@
+﻿@page
+@model Presentacion.Pages.AdminCompModel
+@{
+}
+
+<br>
+<h2 class="text-info">ADMINISTRAR COMPETENCIAS</h2>
+
+<!--FORMULARIO PARA CONSULTAR PROGRAMA-->
+<div class="border" style="">
+    <form method="post" asp-page-handler="uno">
+        <div class="container" style="padding: 20px;">
+             <div class="form-group">
+                <div class="row">
+                    <div class="col-sm-4">
+                        <select id="producto" name="producto" onchange="Mostrar(); " class="form-control"
+                            asp-items="Model.Names">
+                            <option value="" disabled="" selected="">Selecciona el Programa</option>
+                        </select>
+                        <input name="dato" type="hidden" id="datos">
+                        <script type="text/javascript">
+                            function Mostrar() {
+                                /* Para obtener el texto */
+                                var combo = document.getElementById("producto");
+                                var selected = combo.options[combo.selectedIndex].text;
+                                document.getElementById("datos").value = selected;
+                                
+                            }
+                        </script>
+                    </div>
+                    <div class="col-sm-2 ">
+                        <input type="submit" value="Buscar" class="btn btn-primary form-control">
+                    </div>
+                    <div class="col-sm-8 ">
+                        
+                        <input type="text" asp-for="programa.Nombre" readonly class="form-control-plaintext font-italic text-center font-weight-bold text-danger" disabled>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </form>
+
+<!--TABLA CON LA LISTA DE COMPETENCIAS-->
+<div class="border" style="">
+    <table class="table">
+    <tr class="grilla">
+        <th>NUMERO</th>
+        <th>NOMBRE</th>
+        <th>EDITAR</th>
+        <th>ELIMINAR</th>
+        
+    </tr>
+    
+        @foreach(var x in Model.ListCompetencias){
+        <tr>
+            <td>@x.Numero</td>
+            <td>@x.Nombre.ToUpper()</td>
+            <td>
+                <a type="button" asp-page="/Competencia/EditarComp" class="btn btn-success"asp-route-nombre=@Model.programa.Nombre asp-route-competenciaId=@x.Id>Editar</a>
+            </td>
+            <td>
+                <a type="button" asp-page="/Competencia/AdminComp" class="btn btn-danger" asp-route-competenciaId=@x.Id>Eliminar</a>
+            </td>
+        </tr>
+        }
+    
+</table>
+
+</div>
+ 

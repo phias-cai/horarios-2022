@@ -1,0 +1,31 @@
+﻿@page
+@model Presentacion.Pages.AdminAmbModel
+@{
+}
+<br>
+<h2 class="text-info">Administrar Ambiente</h2>
+<br>
+<div class="border">
+<table class="table">
+    <tr class="grilla">
+        <th>Nombre</th>
+        <th>Edicion</th>
+        <th>Eliminación</th>
+    </tr>
+    
+        @foreach(var x in Model.ListaAmbientes){
+        <tr >
+            <td class="grilla">@x.Nombre.ToUpper()</td>
+            
+            
+            <td class="grilla">
+                <a type="button" asp-page="/Ambiente/EditarAmb" class="btn btn-success" asp-route-ambiente=@x.Nombre>Editar</a>
+            </td>
+            <td class="grilla">
+                <a asp-page="/Ambiente/AdminAmb" type="button" class="btn btn-danger" asp-route-ambienteId=@x.Id>Eliminar</a>
+            </td>
+        </tr>
+        }
+    
+</table>
+</div>

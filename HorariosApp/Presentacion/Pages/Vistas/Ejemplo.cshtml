@@ -1,0 +1,114 @@
+﻿@page "{datoId}"
+@using HorariosApp.Dominio
+@model Presentacion.Pages.EjemploModel
+@{
+}
+
+
+<h2 style="text-align: center; color=#FF5733;">Editar Horario Instructor</h2>
+
+
+
+<br>
+
+<div class="border" style="background-color: #C1ECE9;">
+    <div class="container">
+        <br>
+        <br>
+        <form method="post">
+
+
+            <input type="hidden" asp-for="dato.Id">
+            <div class="input-group mb-3">
+                <span class="input-group-text">Ficha Nº</span>
+                <input type="text" asp-for="dato.Ficha" class="form-control" aria-label="Ficha Nº" disabled>
+            </div>
+
+            <div class="input-group mb-3">
+                <span class="input-group-text">Instructor</span>
+                <input type="text" asp-for="dato.Instructor" class="form-control" aria-label="Instructor" disabled>
+            </div>
+
+            <div class="input-group mb-3">
+                <span class="input-group-text">Competencia</span>
+                <input type="text" asp-for="dato.Competencia" class="form-control" aria-label="Competencia" disabled>
+            </div>
+
+            <div class="input-group mb-3">
+                <span class="input-group-text">Resultado</span>
+                <input type="text" asp-for="dato.Resultado" class="form-control" aria-label="Resultado" disabled>
+            </div>
+
+            
+
+            <div class="input-group mb-3">
+                <span class="input-group-text">Ambiente</span>
+                <select id="ambientes" onchange="ShowSelected3(); " class="form-control" asp-items="@Model.NamesA"
+                    asp-for="dato.Ambiente" >
+                    <option value="" disabled="" selected="">Selecciona el Ambiente</option>
+                </select>
+                <input name="Ambiente" type="hidden" id="Amb">
+                </select>
+                <script type="text/javascript">
+                    function ShowSelected3() {
+                        /* Para obtener el texto */
+                        var combo = document.getElementById("ambientes");
+                        var selected = combo.options[combo.selectedIndex].text;  
+                        document.getElementById("Amb").value = selected;
+
+                    }
+                </script>
+            </div>
+             <div class="input-group mb-3">
+                <span class="input-group-text">Apoyo</span>
+                <input name="Apoyo" type="text" asp-for="dato.Apoyo" class="form-control" aria-label="Apoyo"> 
+            </div>
+
+             <div class="input-group mb-3">
+                <span class="input-group-text">Observaciones</span>
+                <textarea name="Observaciones"class="form-control" asp-for="dato.Observaciones" id="exampleFormControlTextarea1" rows="3" asp-for="clase.Observaciones" placeholder="Ingrese las Observaciones" ></textarea>
+            </div>
+            <div class="input-group mb-3">
+                <span class="input-group-text">Dia</span>
+                <input type="text"class="form-control" name="dia" asp-for="dato.Dia" aria-label="Dia" runat="server">
+                  
+            </div>
+            <div class="input-group mb-3">
+                <span class="input-group-text">Hora Inicio</span>
+                
+                <input type="time" name="HoraI" class="form-control" asp-for="dato.HoraInicio" runat="server" required>
+            </div>
+            <div class="input-group mb-3">
+                <span class="input-group-text">Hora Fin</span>
+                
+                <input type="time"  name="HoraF" class="form-control" asp-for="dato.HoraFinal" runat="server"required>
+            </div>
+
+
+
+
+            <div class="input-group mb-3">
+                <input type="submit" value="Guardar"  class="btn btn-primary form-control">
+                
+            </div>
+
+
+        </form>
+    <form  method="post" asp-page-handler="uno">
+        <input type="hidden">
+            <div class="input-group mb-3">
+                <input type="submit" value="Eliminar"  class="btn btn-danger form-control">   
+            </div>
+</form>
+    </div>
+</div>
+
+  @if (@ViewData["ErrorFichaHorario"] != null)
+    {
+        <script type="text/javascript">
+            window.onload = function () {
+                var message = '@ViewData["ErrorFichaHorario"]';
+                alert(message);
+            };
+        </script>
+    }

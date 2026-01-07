@@ -1,0 +1,63 @@
+﻿@page
+@model Presentacion.Pages.AdminResulModel
+@{
+}
+<br>
+<h2 class="text-info">Administrar Resultados de Aprendizaje</h2>
+<!--FORMULARIO PARA CONSULTAR PROGRAMA-->
+<div class="border" style="">
+    <form method="post" asp-page-handler="uno">
+        <div class="container" style="padding: 20px;">
+             <div class="form-group">
+                <div class="row">
+                    <div class="col-sm-4">
+                        <select id="producto" name="producto" onchange="Mostrar(); " class="form-control"
+                            asp-items="Model.Names">
+                            <option value="" disabled="" selected="">Selecciona el Programa</option>
+                        </select>
+                        <input name="dato" type="hidden" id="datos">
+                        <script type="text/javascript">
+                            function Mostrar() {
+                                /* Para obtener el texto */
+                                var combo = document.getElementById("producto");
+                                var selected = combo.options[combo.selectedIndex].text;
+                                document.getElementById("datos").value = selected;
+                                
+                            }
+                        </script>
+                    </div>
+                    <div class="col-sm-2 ">
+                        <input type="submit" value="Buscar" class="btn btn-primary form-control">
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </form>
+
+<!--TABLA CON LA LISTA DE COMPETENCIAS-->
+<div class="border" style="">
+    <table class="table">
+     <tr class="grilla">
+        <th>NÚMERO COMPETENCIA</th>
+        <th>NOMBRE COMPETENCIA</th>
+        <th>CONSULTAR RESULTADOS</th>
+          
+    </tr>
+    
+        @foreach(var x in Model.ListCompetencias){
+        <tr>
+            <td>@x.Numero</td>
+            <td>@x.Nombre.ToUpper()</td>
+            <td>
+                <a type="button" asp-page="/Resultados/AdminResul2" class="btn btn-warning" asp-route-nombreP=@Model.programa.Nombre asp-route-competenciaId=@x.Id asp-route-nombrec=@x.Nombre>CONSULTAR</a>
+            </td>
+           
+        </tr>
+        }
+    
+</table>
+<div style="text-align: center;" class="col-sm-auto">
+    <a type="button" asp-page="/Vistas/IndexAdmin" class="btn btn-success">Regresar al Inicio</a>             
+</div>
+</div>

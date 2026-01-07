@@ -1,0 +1,71 @@
+﻿@page "{competenciaId}"
+@model Presentacion.Pages.AgregarModel
+@{
+}
+<br>
+<h2 class="text-info">Registrar Resultados de Aprendizaje</h2>
+<div class="border" style="">
+    <form method="post" asp-page-handler="uno">
+        <div class="container" style="padding: 20px;">
+            <div class="form-group">
+                <div class="row">
+                    <div class="col-sm-4">
+                        <label for="">Ingrese la cantidad de Resultados a Registrar</label>
+                    </div>
+                    <div class="col-sm-4">
+                        <input type="number"  class="form-control" id="floatingInputValue" name="cantidad"
+                            placeholder="Cuantos resultados ingresará?" value= "Cuantos resultados ingresará?" required>
+                    </div>
+                    <div class="col-sm-2 ">
+                        <input  type="submit" value="Generar" class="btn btn-primary form-control">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+
+    <!-- Agregar forms para los resultados-->
+
+    <form method="post" asp-page-handler="dos">
+        <div class="container" style="padding: 30px;">
+            
+
+            @for (int i = 0; i < Model.numero; i++)
+            {
+                var z = "resultado" + @i;
+                <div class="form-group">
+                    <div class="row">
+                        <div class="col-sm-2">
+                            <label>Nombre Resultado</label>
+                        </div>
+                        <div class="col-sm-4">
+                            <input name="@z" class="form-control">
+                        </div>
+                    </div>
+                </div>
+
+            }
+            <div class="form-group">
+                <div class="row">
+                    <div class="col-sm-2 offset-sm-4">
+
+                        <input type="submit" value="Guardar" class="btn btn-warning form-control">
+                    </div>
+                    <div class="col-sm-2">
+                        <a asp-page="/Vistas/IndexAdmin" class="btn btn-success form-control">Volver</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+
+</div>
+    @if (@ViewData["Exitoso"] != null)
+    {
+        <script type="text/javascript">
+            window.onload = function () {
+                var message = '@ViewData["Exitoso"]';
+                alert(message);
+            };
+        </script>
+    }
